@@ -3,7 +3,6 @@ Welcome to the EasyRoman wiki!
 Installation:
 pip install EasyRoman
 
-==============================================================================================================
 Usage:
 
 #import the library:
@@ -16,13 +15,12 @@ num = RomanNumber()
 print(num.convert("M"))
 print(num.convert(1234))
 
-==============================================================================================================
 Output:
 1000
 MCCXXXIV
-==============================================================================================================
+
 
 Exception:
-Error, cannot compute -> Could be any ambigious input.
+Error, cannot compute -> Could be any ambiguous input.
 Expected Roman string, Got an invalid input  -> Invalid Roman Input.
 Expected Integer, got { the type of input } -> Invalid Input type when trying to convert integer to Roman.
